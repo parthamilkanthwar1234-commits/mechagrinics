@@ -307,6 +307,46 @@
     </div>
   </section>
 
+  <!-- Automation Working Section -->
+  <section id="automation" class="py-10 md:py-16 bg-green-50">
+    <div class="container mx-auto px-4 md:px-6 lg:px-12 xl:px-20">
+      <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-green-800 mb-4 md:mb-6 text-center">
+        Automation Working
+      </h2>
+      <p class="text-base md:text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto text-center px-4">
+        The <span class="font-semibold text-green-700">automation system</span> uses a camera to detect crop plants in real time. The Raspberry Pi processes the captured images and calculates the required blade movement timing. It sends the control signal to the STM32 microcontroller, which operates the motor driver. The motor driver controls the NEMA 34 stepper motor, which drives the mechanical linkage to rotate the weeding blade through 180°. This synchronized process helps remove weeds between crop plants while minimizing crop damage.
+      </p>
+    </div>
+  </section>
+
+  <!-- Sprayer Working Section -->
+  <section id="sprayer" class="py-10 md:py-16 bg-white">
+    <div class="container mx-auto px-4 md:px-6 lg:px-12 xl:px-20">
+      <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-green-800 mb-4 md:mb-6 text-center">
+        Sprayer Working
+      </h2>
+      <p class="text-base md:text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto text-center px-4">
+        Our <span class="font-semibold text-green-700">automatic pesticide spraying system</span> consists of four spray nozzles positioned to spray directly onto four maize crop rows. A rotary encoder detects tractor movement and sends signals to the controller. The controller activates the 12 V DC pump, which supplies pesticide from the 60-litre tank to all four nozzles. When the tractor stops, the pump automatically switches OFF. This ensures uniform pesticide application on maize leaves and stems while reducing unnecessary chemical usage.
+      </p>
+
+      <div class="max-w-2xl mx-auto mt-8 md:mt-10">
+        <figure class="rounded-2xl overflow-hidden border border-stone-200 shadow-sm bg-white hover:shadow-xl transition-shadow duration-300">
+          <div class="p-3 md:p-4 bg-white">
+            <img
+              src="assets/weeder_sprayer_nozzle.jpg"
+              alt="Multi-Row Weeder Spray Boom and Nozzle CAD View"
+              class="w-full aspect-[4/3] object-contain"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="px-4 py-3 bg-stone-50 border-t border-stone-100 text-sm font-semibold text-stone-600 text-center">
+            Spray Boom &amp; Nozzle Assembly
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- Why Choose Our Multi-Row Weeder Section -->
   <section id="why-choose" class="py-10 md:py-16 bg-green-50">
     <div class="container mx-auto px-4 md:px-6 lg:px-12 xl:px-20">
